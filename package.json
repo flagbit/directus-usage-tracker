@@ -75,6 +75,16 @@
     "@directus/sdk": "^17.0.0",
     "chart.js": "^4.4.0"
   },
+  "overrides": {
+    "axios": "1.16.0",
+    "brace-expansion@1": "1.1.20",
+    "brace-expansion@2": "2.1.6",
+    "browserslist": "4.28.7",
+    "flatted": "3.4.2",
+    "form-data": "4.0.6",
+    "joi": "17.13.9",
+    "vite@4": "4.5.10"
+  },
   "files": [
     "dist",
     "README.md",
